@@ -1,0 +1,33 @@
+food_name,cuisine,goal,calories,fat_g,sugar_g,protein_g,fiber_g,sodium_mg,positive,negative
+Idli with Sambar,South Indian,weight_loss,140,2.5,3,5,4,320,Steamed and light; easy to digest.,Needs a protein side for a fuller meal.
+Veg Soup,Global,weight_loss,90,2.0,4,3,3,220,Low calorie and hydrating.,May not keep you full for long.
+Greek Yogurt Bowl,Global,weight_loss,160,4.0,6,12,2,90,High protein with controlled calories.,Some versions contain added sugar.
+Grilled Chicken Salad,American,weight_loss,220,7.0,5,24,6,280,High protein and fiber.,Dressings can add calories.
+Sprouts Chaat,North Indian,weight_loss,150,3.0,4,8,6,260,Fiber-rich and filling.,Too much chutney can increase sugar.
+Oats Upma,South Indian,weight_loss,180,5.0,3,6,5,310,Whole grain and satisfying.,Can become oily if overcooked.
+Brown Rice Veg Bowl,Chinese,weight_loss,210,5.0,4,7,6,340,Balanced and filling.,Portion size still matters.
+Miso Soup with Tofu,Japanese,weight_loss,110,3.0,2,8,2,480,Light and warm with some protein.,Can be high in sodium.
+Peanut Butter Banana Oats,American,weight_gain,320,12.0,12,10,8,150,Calorie-dense and healthy.,Easy to overeat if portions are too large.
+Paneer Paratha,North Indian,weight_gain,330,14.0,4,14,6,520,Good energy with protein.,Can get heavy if too much ghee is used.
+Avocado Toast with Eggs,Global,weight_gain,300,16.0,3,14,6,260,Healthy fats support calorie intake.,Not ideal if you need a very light meal.
+"Rice, Dal and Ghee",South Indian,weight_gain,360,10.0,3,13,5,390,Comforting and calorie-rich.,Too much ghee may increase saturated fat.
+Trail Mix,Global,weight_gain,280,18.0,8,8,5,120,Nuts and seeds are nutrient dense.,Easy to eat too much of.
+Banana Milkshake,American,weight_gain,290,8.0,24,9,3,180,Quick energy and easy to drink.,Can be sugary if sweetened.
+Whole Wheat Pasta with Paneer,Italian,weight_gain,340,11.0,6,16,7,420,Balanced carbs and protein.,Sauces can add extra calories.
+Salmon Rice Bowl,Japanese,weight_gain,350,15.0,4,20,4,360,Protein and healthy fats.,Usually more expensive.
+Grilled Chicken with Rice,American,muscle_gain,310,8.0,2,30,3,280,High protein and good for recovery.,Needs vegetables for better balance.
+Paneer Bhurji with Roti,North Indian,muscle_gain,290,13.0,5,18,5,430,High protein vegetarian option.,Can become oily if overcooked.
+Moong Dal Chilla,North Indian,muscle_gain,220,7.0,3,15,6,240,Protein-rich and filling.,Needs a good chutney or side.
+Tofu Stir Fry with Brown Rice,Chinese,muscle_gain,260,8.0,4,17,7,310,Balanced plant protein meal.,Sauces can add sodium.
+Sushi with Edamame,Japanese,muscle_gain,240,6.0,5,16,4,260,Light protein-rich meal.,May be low in calories for bulking.
+Chicken Teriyaki Bowl,Japanese,muscle_gain,300,7.0,8,25,4,540,Good protein and carbs.,Sauce can be sweet.
+Omelette with Whole Wheat Toast,Global,muscle_gain,260,12.0,3,18,4,250,Simple and protein rich.,Less filling without vegetables.
+Greek Yogurt with Nuts,Global,muscle_gain,240,10.0,8,15,3,110,Great protein snack.,Some yogurts have added sugar.
+Mixed Vegetable Salad,Global,low_sugar,120,4.0,5,4,6,120,Very low sugar and high fiber.,May feel too light alone.
+Grilled Fish with Veggies,Global,low_sugar,240,9.0,2,26,4,260,High protein and low sugar.,Needs fresh seasoning to taste good.
+Dal with Phulka,North Indian,low_sugar,200,5.0,3,11,6,350,Balanced and filling.,Portion control matters.
+Steamed Idli,South Indian,low_sugar,130,2.0,2,4,3,220,Light and easy to digest.,Best paired with sambar or protein.
+Minestrone Soup,Italian,low_sugar,150,4.0,5,6,6,290,Vegetable-rich and soothing.,Restaurant versions can be salty.
+Vegetable Stir Fry,Chinese,low_sugar,170,5.0,4,6,5,250,Low sugar and nutrient dense.,Avoid sweet sauces.
+Natto with Brown Rice,Japanese,low_sugar,210,8.0,2,14,5,300,Fermented and protein rich.,Taste can be unusual for beginners.
+Tofu Lettuce Wraps,Korean,low_sugar,180,6.0,3,12,4,260,Fresh and low in sugar.,Can be too light for some people.
